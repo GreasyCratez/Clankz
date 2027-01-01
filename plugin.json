@@ -1,0 +1,47 @@
+{
+  "name": "Clankz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Clnk",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CLANKZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Drive"
+    },
+    {
+      "parameter": 3,
+      "label": "Blend"
+    },
+    {
+      "parameter": 2,
+      "label": "Level"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Bass"
+    },
+    {
+      "parameter": 7,
+      "label": "Treble"
+    },
+    {
+      "parameter": 9,
+      "label": "Grunt"
+    }
+  ],
+  "file32": "VST/clankz-arm32.so",
+  "file64": "VST/clankz-arm64.so",
+  "description": "A modern metal bass drive with its own clean path",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
